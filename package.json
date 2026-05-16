@@ -1,0 +1,13 @@
+{
+  "name": "skill-login-main",
+  "version": "1.0.0",
+  "description": "SkillLogin Fullstack App",
+  "scripts": {
+    "start": "concurrently \"npm run start-backend\" \"npm run start-frontend\"",
+    "start-backend": "cd Backend && npm run dev",
+    "start-frontend": "cd Frontend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
